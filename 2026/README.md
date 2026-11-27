@@ -10,7 +10,9 @@
 <a name="classes"></a>
 ### **Classes and Activities**
 
-TBA
+- (Sat) **Nov 26**, 2026
+	- AM
+	- PM
 
 <a name="lecturer"></a>
 ### **Lecturer**
