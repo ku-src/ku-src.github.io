@@ -1,10 +1,11 @@
 # 01418496 - Selected Topic in Computer Science
 
 ### **Hybrid Class**
-- #XXXXX, [Google Meet](https://meet.google.com/) & [Google Classroom](#) 
+- #15406, [Google Meet](https://meet.google.com/) & [Google Classroom](https://classroom.google.com/u/4/c/OTAxMTUyNzYwNTA4) 
 
 ### **Time**
-- 09:00 - 12:00 [and/or] 13:00 - 16:00
+- 09:00 - 12:00 
+- 13:00 - 16:00
 
 <a name="classes"></a>
 ### **Classes and Activities**
@@ -15,6 +16,7 @@ TBA
 ### **Lecturer**
 - [Maykin Warasart](https://www.google.com/search?q="Maykin+Warasart") ([เมฆินทร์ วรศาสตร์](https://www.google.com/search?q="เมฆินทร์ วรศาสตร์")), [[FB](https://www.facebook.com/maeklong)] [[X](https://x.com/maeklong)]
 	- Approved Volunteer – Center for Cyber Safe and Education
+	- Certified EC-Council Instructor (CEI)
 	- Microsoft Certified Trainer (MCT)
 	- Microsoft Certified Educator (MCE)
 	- Google Certified Educator (GCE) Level 1 & 2
