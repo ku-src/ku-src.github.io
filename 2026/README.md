@@ -7,6 +7,8 @@
 - 09:00 - 12:00 
 - 13:00 - 16:00
 
+	[![Room #150416](Image/Room.jpg "That's where we met")](#)
+
 <a name="classes"></a>
 ### **Classes and Activities**
 
