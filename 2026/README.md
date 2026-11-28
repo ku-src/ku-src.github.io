@@ -1,7 +1,7 @@
 # 01418496 - Selected Topic in Computer Science
 
 ### **Hybrid Class**
-- #15406, [Google Meet](https://meet.google.com/) & [Google Classroom](https://classroom.google.com/u/4/c/OTAxMTUyNzYwNTA4) 
+- #150416, [Google Meet](https://meet.google.com/) & [Google Classroom](https://classroom.google.com/u/4/c/OTAxMTUyNzYwNTA4) 
 
 ### **Time**
 - 09:00 - 12:00 
