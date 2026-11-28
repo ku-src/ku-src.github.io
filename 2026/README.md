@@ -10,7 +10,7 @@
 <a name="classes"></a>
 ### **Classes and Activities**
 
-- (Sat) **Nov 26**, 2026
+- (Sat) **Nov 28**, 2026
 	- AM
 	- PM
 
