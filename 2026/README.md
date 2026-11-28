@@ -101,7 +101,7 @@ TBA
 [Sirawit T.](#),
 [Sorawit P.](#),
 [Supakan J.](#),
-[Supasin K.](#),
+[Supasin K.](https://k400000.github.io/Profile),
 [Suwat S.](#),
 [Tanakit T.](#),
 [Techit S.](#),
