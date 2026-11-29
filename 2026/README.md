@@ -19,6 +19,10 @@
 	[![PM Section](Image/20261128_150352.jpg "Day 1 - AM Group")](Image/20261128_150352_o.jpg)
 
 - (Sat) **Dec 5**, 2026
+- (Sat) **Dec 12**, 2026
+- (Fri) **Dec 18**, 2026
+- (Sat) **Dec 19**, 2026
+- (Sat) **Dec 26**, 2026
 
 <a name="lecturer"></a>
 ### **Lecturer**
