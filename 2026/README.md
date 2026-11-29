@@ -118,10 +118,10 @@ TBA
 [Vayu K.](https://vayukx.github.io/profile),
 [Wannasa D.](#),
 [Waranya P.](#),
-[Warin S.](#),
+[Warin S.](https://warincode.github.io/Profile),
 [Watsapol P.](https://watsapol-pinkrekkrij-art.github.io/Profile),
 [Weerawat B.](#),
-[Wetphisit P.](#),
+[Wetphisit P.](https://jentlej.github.io/Profile),
 [Wutthinan P.](#),
 [Wutthiphat S.](#)
 
