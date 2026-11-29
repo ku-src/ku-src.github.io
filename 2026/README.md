@@ -73,7 +73,7 @@ TBA
 [Nichakorn C.](#),
 [Nisarat K.](#),
 [Pakawat C.](#),
-[Pannawat N.](#),
+[Pannawat N.](ttps://pannawat1233.github.io/Profile),
 [Panupong O.](#),
 [Paripat S.](#),
 [Pattadon A.](#),
@@ -128,6 +128,8 @@ TBA
 
 ### Int'l Computer Security Day 2026
 
+[Hash Function](https://pannawat1233.github.io/Hash-function/),
+Integrity,
 [Policy](https://midrakfanpleng.github.io/Integrity)
 
 ---
