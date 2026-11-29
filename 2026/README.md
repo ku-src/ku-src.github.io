@@ -115,7 +115,7 @@ TBA
 [Thinnakorn J.](#),
 [Ukkun C.](#),
 [Varunyu K.](#),
-[Vayu K.](#),
+[Vayu K.](https://vayukx.github.io/profile),
 [Wannasa D.](#),
 [Waranya P.](#),
 [Warin S.](#),
@@ -130,6 +130,7 @@ TBA
 
 [Ciphertext](https://ppruckkkk.github.io/Ciphertext),
 Digital Signature,
+[Encoding](https://vayukx.github.io/Encoding),
 [Hash Function](https://pannawat1233.github.io/Hash-function/),
 [Identity Proofing](https://omexga.github.io/Identity-proofing),
 Integrity,
