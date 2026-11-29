@@ -2,12 +2,11 @@
 
 ### **Hybrid Class**
 - #150416, [Google Meet](https://meet.google.com/) & [Google Classroom](https://classroom.google.com/u/4/c/OTAxMTUyNzYwNTA4) 
+	[![Room #150416](Image/Room.jpg "That's where we met")](Image/Room_o.jpg)
 
 ### **Time**
 - 09:00 - 12:00 
 - 13:00 - 16:00
-
-	[![Room #150416](Image/Room.jpg "That's where we met")](#)
 
 <a name="classes"></a>
 ### **Classes and Activities**
