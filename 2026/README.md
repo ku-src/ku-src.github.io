@@ -126,7 +126,7 @@ TBA
 [Wutthiphat S.](#)
 
 
-### Int'l Computer Security Day 2026
+### **Int'l Computer Security Day 2026**
 
 Black-box Testing,
 [Ciphertext](https://ppruckkkk.github.io/Ciphertext),
