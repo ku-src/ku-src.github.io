@@ -47,7 +47,7 @@ TBA
 [Anupat S.](#),
 [Apimongkol C.](#),
 [Apiruk B.](#),
-[Apiwich S.](#),
+[Apiwich S.](https://omexga.github.io/Profile),
 [Atirut W.](#),
 [Auparima I.](https://midrakfanpleng.github.io/Profile),
 [Banthita C.](#),
@@ -57,7 +57,7 @@ TBA
 [Chonchanok R.](#),
 [Dechathon T.](#),
 [Jakkapat S.](#),
-[Keerati S.](#),
+[Keerati S.](https://ppruckkkk.github.io/profile),
 [Khounuch S.](#),
 [Kitiphoom S.](#),
 [Kitthaporn R.](#),
@@ -128,8 +128,10 @@ TBA
 
 ### Int'l Computer Security Day 2026
 
+[Ciphertext](https://ppruckkkk.github.io/Ciphertext),
 Digital Signature,
 [Hash Function](https://pannawat1233.github.io/Hash-function/),
+[Identity Proofing](https://omexga.github.io/Identity-proofing),
 Integrity,
 [Policy](https://watsapol-pinkrekkrij-art.github.io/Policy)
 
