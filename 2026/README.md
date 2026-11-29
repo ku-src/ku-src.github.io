@@ -135,6 +135,7 @@ Digital Signature,
 [Hash Function](https://pannawat1233.github.io/Hash-function/),
 [Identity Proofing](https://omexga.github.io/Identity-proofing),
 Integrity,
+Open Authorization (OAuth),
 [Policy](https://watsapol-pinkrekkrij-art.github.io/Policy),
 White-box Testing
 
