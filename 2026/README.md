@@ -49,7 +49,7 @@ TBA
 [Apiruk B.](#),
 [Apiwich S.](#),
 [Atirut W.](#),
-[Auparima I.](#),
+[Auparima I.](https://midrakfanpleng.github.io/Profile),
 [Banthita C.](#),
 [Chanon S.](#),
 [Chettha T.](#),
@@ -119,7 +119,7 @@ TBA
 [Wannasa D.](#),
 [Waranya P.](#),
 [Warin S.](#),
-[Watsapol P.](#),
+[Watsapol P.](https://watsapol-pinkrekkrij-art.github.io/Profile),
 [Weerawat B.](#),
 [Wetphisit P.](#),
 [Wutthinan P.](#),
@@ -130,7 +130,7 @@ TBA
 
 [Hash Function](https://pannawat1233.github.io/Hash-function/),
 Integrity,
-[Policy](https://midrakfanpleng.github.io/Integrity)
+[Policy](https://watsapol-pinkrekkrij-art.github.io/Policy)
 
 ---
 
