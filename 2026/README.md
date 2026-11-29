@@ -13,7 +13,10 @@
 
 - (Sat) **Nov 28**, 2026
 	- AM
+	[![AM Section](Image/20261128_113920.jpg "Day 1 - AM Group")](Image/20261128_113920_o.jpg)
+
 	- PM
+	[![PM Section](Image/20261128_150352.jpg "Day 1 - AM Group")](Image/20261128_150352_o.jpg)
 
 <a name="lecturer"></a>
 ### **Lecturer**
