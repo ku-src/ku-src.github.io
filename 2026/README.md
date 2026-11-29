@@ -18,6 +18,8 @@
 	- PM
 	[![PM Section](Image/20261128_150352.jpg "Day 1 - AM Group")](Image/20261128_150352_o.jpg)
 
+- (Sat) **Dec 5**, 2026
+
 <a name="lecturer"></a>
 ### **Lecturer**
 - [Maykin Warasart](https://www.google.com/search?q="Maykin+Warasart") ([เมฆินทร์ วรศาสตร์](https://www.google.com/search?q="เมฆินทร์ วรศาสตร์")), [[FB](https://www.facebook.com/maeklong)] [[X](https://x.com/maeklong)]
