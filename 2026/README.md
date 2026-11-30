@@ -183,6 +183,7 @@ Open Authorization (OAuth),
 [Steganography](https://oreopn.github.io/Steganography),
 [Stream Cipher](https://nichakornlee.github.io/Stream-cipher),
 [Threat Modeling](https://nisaratkaewpok2526.github.io/threat-modeling),
+[Transposition](https://ukkunchamchoi.github.io/Transposition),
 White-box Testing,
 [Work Factor](https://sorawit-sudroe.github.io/Work-factor)
 
