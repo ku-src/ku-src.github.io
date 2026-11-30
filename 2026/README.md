@@ -118,7 +118,7 @@ TBA
 [Supakan J.](#),
 [Supasin K.](https://k400000.github.io/Profile),
 [Suwat S.](https://kiyang101.github.io/Profile),
-[Tanakit T.](#),
+[Tanakit T.](https://dekpete888.github.io/profile),
 [Techit S.](#),
 [Thanadol O.](#),
 [Thanakit S.](#),
@@ -148,7 +148,7 @@ TBA
 [Attack Surface](https://kimitomx.github.io/Attack-surface),
 [Authorization](https://fivegi.github.io/Authorization/),
 [Availability](https://getenzyy.github.io/Availability),
-Black-box Testing,
+[Black-box Testing](https://jentlej.github.io/Black-Box-Testing),
 [CIA Triad](https://phantats.github.io/CIA-AIC-triad),
 [Ciphertext](https://ppruckkkk.github.io/Ciphertext),
 [Compliance](https://shirox000.github.io/Compliance),
@@ -186,7 +186,7 @@ Integrity,
 [Stream Cipher](https://nichakornlee.github.io/Stream-cipher),
 [Threat Modeling](https://nisaratkaewpok2526.github.io/threat-modeling),
 [Transposition](https://ukkunchamchoi.github.io/Transposition),
-White-box Testing,
+[White-box Testing](https://dekpete888.github.io/White-Box-Testing),
 [Work Factor](https://sorawit-sudroe.github.io/Work-factor)
 
 ---
