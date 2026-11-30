@@ -142,6 +142,7 @@ TBA
 
 [Acceptable Risk](https://piklnwza.github.io/Acceptable-risk),
 [Accountability](https://tunza007.github.io/Accountability),
+[Asymmetric](https://mawinbosri.github.io/Asymmetric),
 [Attack Surface](https://kimitomx.github.io/Attack-surface),
 [Authorization](https://fivegi.github.io/Authorization/),
 [Availability](https://getenzyy.github.io/Availability),
