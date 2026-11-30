@@ -83,7 +83,7 @@ TBA
 [Nawaphon P.](#),
 [Ngeonpetch D.](#),
 [Nichakorn C.](https://nichakornlee.github.io/Profile),
-[Nisarat K.](#),
+[Nisarat K.](https://nisaratkaewpok2526.github.io/profile),
 [Pakawat C.](#),
 [Pannawat N.](ttps://pannawat1233.github.io/Profile),
 [Panupong O.](#),
@@ -140,6 +140,8 @@ TBA
 
 ### **Int'l Computer Security Day 2026**
 
+[Acceptable Risk](https://piklnwza.github.io/Acceptable-risk),
+[Accountability](https://tunza007.github.io/Accountability),
 [Authorization](https://fivegi.github.io/Authorization/),
 Black-box Testing,
 [CIA Triad](https://phantats.github.io/CIA-AIC-triad),
@@ -169,6 +171,7 @@ Open Authorization (OAuth),
 [Sandbox](https://kooigol123.github.io/Sandbox),
 [Steganography](https://oreopn.github.io/Steganography),
 [Stream Cipher](https://nichakornlee.github.io/Stream-cipher),
+[Threat Modeling](https://nisaratkaewpok2526.github.io/threat-modeling),
 White-box Testing
 
 ---
