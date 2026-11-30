@@ -113,7 +113,7 @@ TBA
 [Sappwat T.](#),
 [Sirawan K.](#),
 [Sirawit T.](https://sirawit17766.github.io/profile),
-[Sorawit P.](#),
+[Sorawit P.](https://sorawit-sudroe.github.io/profile),
 [Supakan J.](#),
 [Supasin K.](https://k400000.github.io/Profile),
 [Suwat S.](https://kiyang101.github.io/Profile),
