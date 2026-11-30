@@ -135,11 +135,12 @@ TBA
 [Weerawat B.](#),
 [Wetphisit P.](https://jentlej.github.io/Profile),
 [Wutthinan P.](#),
-[Wutthiphat S.](#)
+[Wutthiphat S.](https://fivegi.github.io/Profile/)
 
 
 ### **Int'l Computer Security Day 2026**
 
+[Authorization](https://fivegi.github.io/Authorization/),
 Black-box Testing,
 [Ciphertext](https://ppruckkkk.github.io/Ciphertext),
 Digital Signature,
