@@ -146,6 +146,7 @@ TBA
 [Accountability](https://tunza007.github.io/Accountability),
 [Asymmetric](https://mawinbosri.github.io/Asymmetric),
 [Attack Surface](https://kimitomx.github.io/Attack-surface),
+[Attribute-based Access Control](https://naiyananb-ship-it.github.io/attribute-based-access-control),
 [Authorization](https://fivegi.github.io/Authorization/),
 [Availability](https://getenzyy.github.io/Availability),
 [Black-box Testing](https://jentlej.github.io/Black-Box-Testing),
@@ -180,6 +181,7 @@ Integrity,
 [Risk](https://sirawit17766.github.io/Risk),
 [Role-based Access Control (RBAC)](https://pichayachai-klad.github.io/RBAC),
 [Sandbox](https://kooigol123.github.io/Sandbox),
+[Single Factor Authentication](https://varunyuofficial.github.io/Single-factor-authentication),
 [Smurf](https://kitwow.github.io/Smurf),
 [Standard](https://babyjust.github.io/Standard),
 [Steganography](https://oreopn.github.io/Steganography),
@@ -188,6 +190,7 @@ Integrity,
 [Transposition](https://ukkunchamchoi.github.io/Transposition),
 [White-box Testing](https://dekpete888.github.io/White-Box-Testing),
 [Work Factor](https://sorawit-sudroe.github.io/Work-factor)
+[Zero Day](https://v-isi0nzer-o.github.io/zero-day)
 
 ---
 
