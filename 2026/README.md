@@ -3,6 +3,7 @@
 ### **Hybrid Class**
 - #150416, [Google Meet](https://meet.google.com/) & [Google Classroom](https://classroom.google.com/u/4/c/OTAxMTUyNzYwNTA4) 
 	[![Room #150416](Image/Room.jpg "That's where we met")](Image/Room_o.jpg)
+	![Int'l Computer Security Day '26](Image/20261128_123345.jpg "Int'l Computer Security Day '26")
 
 ### **Time**
 - 09:00 - 12:00 
@@ -19,7 +20,6 @@
 	[![PM Section](Image/20261128_150352.jpg "Day 1 - PM Group")](Image/20261128_150352_o.jpg)
 
 	- Int'l Computer Security Day 2026
-	![Int'l Computer Security Day '26](Image/20261128_123345.jpg "Int'l Computer Security Day '26")
 	![Int'l Computer Security Day '26](Image/20261128_123352.jpg "Int'l Computer Security Day '26")
 	
 
