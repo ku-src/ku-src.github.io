@@ -19,6 +19,7 @@
 	[![PM Section](Image/20261128_150352.jpg "Day 1 - PM Group")](Image/20261128_150352_o.jpg)
 
 	- Int'l Computer Security Day 2026
+	![Int'l Computer Security Day '26](Image/20261128_123345.jpg "Int'l Computer Security Day '26")
 	![Int'l Computer Security Day '26](Image/20261128_123352.jpg "Int'l Computer Security Day '26")
 	
 
