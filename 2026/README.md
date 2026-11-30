@@ -107,7 +107,7 @@ TBA
 [Punnawat L.](https://punnawat235.github.io/Profile),
 [Ratchatapol P.](#),
 [Ruchirada I.](#),
-[Sahanat S.](#),
+[Sahanat S.](https://kimitomx.github.io/Profile),
 [Sahasap P.](#),
 [Saheedan T.](#),
 [Sappwat T.](#),
@@ -142,6 +142,7 @@ TBA
 
 [Acceptable Risk](https://piklnwza.github.io/Acceptable-risk),
 [Accountability](https://tunza007.github.io/Accountability),
+[Attack Surface](https://kimitomx.github.io/Attack-surface),
 [Authorization](https://fivegi.github.io/Authorization/),
 Black-box Testing,
 [CIA Triad](https://phantats.github.io/CIA-AIC-triad),
