@@ -144,6 +144,7 @@ TBA
 [Accountability](https://tunza007.github.io/Accountability),
 [Attack Surface](https://kimitomx.github.io/Attack-surface),
 [Authorization](https://fivegi.github.io/Authorization/),
+[Availability](https://getenzyy.github.io/Availability),
 Black-box Testing,
 [CIA Triad](https://phantats.github.io/CIA-AIC-triad),
 [Ciphertext](https://ppruckkkk.github.io/Ciphertext),
@@ -168,15 +169,18 @@ Integrity,
 [MFA](https://kiyang101.github.io/Multi-factor-authentication),
 [Need to Know](https://techitsenarach-ship-it.github.io/Need-to-know),
 Open Authorization (OAuth),
+[Patch](https://thinnakorn99.github.io/patch/),
 [Policy](https://watsapol-pinkrekkrij-art.github.io/Policy),
 [Privacy](https://phannakorn0257.github.io/Privacy/),
 [Risk](https://sirawit17766.github.io/Risk),
+[Role-based Access Control (RBAC)](https://pichayachai-klad.github.io/RBAC),
 [Sandbox](https://kooigol123.github.io/Sandbox),
 [Smurf](https://kitwow.github.io/Smurf),
 [Steganography](https://oreopn.github.io/Steganography),
 [Stream Cipher](https://nichakornlee.github.io/Stream-cipher),
 [Threat Modeling](https://nisaratkaewpok2526.github.io/threat-modeling),
-White-box Testing
+White-box Testing,
+[Work Factor](https://sorawit-sudroe.github.io/Work-factor)
 
 ---
 
