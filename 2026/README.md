@@ -1,4 +1,4 @@
-# 01418496 - Selected Topic in Computer Science
+# 01418496 - Selected Topic in Computer Science (Cybersecurity)
 
 ### **Hybrid Class**
 - #150416, [Google Meet](https://meet.google.com/) & [Google Classroom](https://classroom.google.com/u/4/c/OTAxMTUyNzYwNTA4) 
