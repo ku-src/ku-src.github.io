@@ -106,7 +106,7 @@ TBA
 [Pranumat P.](#),
 [Punnaphop M.](#),
 [Punnawat L.](https://punnawat235.github.io/Profile),
-[Ratchatapol P.](#),
+[Ratchatapol P.](https://ratchata2548.github.io/Profile),
 [Ruchirada I.](#),
 [Sahanat S.](https://kimitomx.github.io/Profile),
 [Sahasap P.](#),
@@ -150,6 +150,7 @@ TBA
 [Authorization](https://fivegi.github.io/Authorization/),
 [Availability](https://getenzyy.github.io/Availability),
 [Black-box Testing](https://jentlej.github.io/Black-Box-Testing),
+[Certificate Authority](https://chettha-t.github.io/Certificate-Authority/)
 [CIA Triad](https://phantats.github.io/CIA-AIC-triad),
 [Ciphertext](https://ppruckkkk.github.io/Ciphertext),
 [Compliance](https://shirox000.github.io/Compliance),
