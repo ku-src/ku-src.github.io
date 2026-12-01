@@ -160,6 +160,7 @@ TBA
 [Cryptology](https://rapbeerpakawat-max.github.io/Cryptology/),
 [Data Classification](https://r24u.github.io/Data-Classification),
 [Decryption](https://phoodis.github.io/Decryption/),
+[Digital Certificate](https://paripat-srikladnu.github.io/Digital-certificate),
 [Digital Signature](https://thanadol23.github.io/Digital-signatures/),
 [Dynamic Testing](https://thirdbot.github.io/Dynamic-testing),
 [Encoding](https://vayukx.github.io/Encoding),
