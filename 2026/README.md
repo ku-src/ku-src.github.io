@@ -88,7 +88,7 @@ TBA
 [Pakawat C.](#),
 [Pannawat N.](ttps://pannawat1233.github.io/Profile),
 [Panupong O.](#),
-[Paripat S.](#),
+[Paripat S.](https://paripat-srikladnu.github.io/Profile),
 [Pattadon A.](#),
 [Pattaraporn N.](#),
 [Peeranut T.](#),
