@@ -202,7 +202,7 @@ Integrity,
 [Threat Modeling](https://nisaratkaewpok2526.github.io/threat-modeling),
 [Transposition](https://ukkunchamchoi.github.io/Transposition),
 [White-box Testing](https://dekpete888.github.io/White-Box-Testing),
-[Work Factor](https://sorawit-sudroe.github.io/Work-factor)
+[Work Factor](https://sorawit-sudroe.github.io/Work-factor),
 [Zero Day](https://v-isi0nzer-o.github.io/zero-day)
 
 ---
