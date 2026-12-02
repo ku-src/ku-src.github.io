@@ -151,14 +151,14 @@ TBA
 [Authorization](https://fivegi.github.io/Authorization/),
 [Availability](https://getenzyy.github.io/Availability),
 [Black-box Testing](https://jentlej.github.io/Black-Box-Testing),
-[Certificate Authority](https://chettha-t.github.io/Certificate-Authority/)
+[Certificate Authority](https://chettha-t.github.io/Certificate-Authority)
 [CIA Triad](https://phantats.github.io/CIA-AIC-triad),
 [Ciphertext](https://ppruckkkk.github.io/Ciphertext),
 [Compliance](https://shirox000.github.io/Compliance),
 [Computer Virus](https://banthitachal-dev.github.io/Computer-virus/),
 [Confidentiality](https://minniemy1234.github.io/Confidentiality),
 [Cryptanalysis](https://weerawat-b.github.io/Cryptanalysis),
-[Crpytography](https://lipponfeii.github.io/Cryptography/),
+[Cryptography](https://lipponfeii.github.io/Cryptography/),
 [Cryptology](https://rapbeerpakawat-max.github.io/Cryptology/),
 [Data Classification](https://r24u.github.io/Data-Classification),
 [Decryption](https://phoodis.github.io/Decryption/),
