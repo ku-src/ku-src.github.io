@@ -82,7 +82,7 @@ TBA
 [Nathawat T.](#),
 [Nattanan H.](#),
 [Nawaphon P.](#),
-[Ngeonpetch D.](#),
+[Ngeonpetch D.](https://ngeon77.github.io/Profile),
 [Nichakorn C.](https://nichakornlee.github.io/Profile),
 [Nisarat K.](https://nisaratkaewpok2526.github.io/profile),
 [Pakawat C.](#),
