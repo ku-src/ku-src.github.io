@@ -25,7 +25,7 @@
 
 - (Sat) **Dec 5**, 2026
 	- AM [https://youtu.be/_Gzb6WaQzK8](https://youtu.be/_Gzb6WaQzK8)
-	- PM [#](#)
+	- PM [https://youtu.be/Gxx534I-cKk](https://youtu.be/Gxx534I-cKk)
 	
 - (Sat) **Dec 12**, 2026
 - (Fri) **Dec 18**, 2026
