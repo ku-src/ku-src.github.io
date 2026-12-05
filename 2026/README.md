@@ -103,7 +103,7 @@ TBA
 [Phudit T.](#),
 [Phutthipong P.](https://devphutthi.github.io/Profile),
 [Pichayachai K.](#),
-[Pisit P.](#),
+[Pisit P.](https://kidbank201.github.io/profile),
 [Piyakorn K.](https://shiseko.github.io/Profile),
 [Piyongkul T.](#),
 [Pranumat P.](#),
