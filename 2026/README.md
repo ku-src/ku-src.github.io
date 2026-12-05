@@ -161,7 +161,7 @@ TBA
 [Computer Virus](https://banthitachal-dev.github.io/Computer-virus/),
 [Confidentiality](https://minniemy1234.github.io/Confidentiality),
 [Cryptanalysis](https://weerawat-b.github.io/Cryptanalysis),
-[Cryptography](https://lipponfeii.github.io/Cryptography/),
+[Cryptography](https://lipponfeii.github.io/Cryptography),
 [Cryptology](https://rapbeerpakawat-max.github.io/Cryptology),
 [Data Classification](https://r24u.github.io/Data-Classification),
 [Data Owner/Controller](https://ngeon77.github.io/Data-owner-controller),
