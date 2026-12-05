@@ -161,6 +161,7 @@ TBA
 [Computer Virus](https://banthitachal-dev.github.io/Computer-virus/),
 [Confidentiality](https://minniemy1234.github.io/Confidentiality),
 [Confusion](https://kewsudlior.github.io/Confusion),
+[Covert Security Testing](https://zackkyjang.github.io/Covert-Security-Testing),
 [Cryptanalysis](https://weerawat-b.github.io/Cryptanalysis),
 [Cryptography](https://lipponfeii.github.io/Cryptography),
 [Cryptology](https://rapbeerpakawat-max.github.io/Cryptology),
