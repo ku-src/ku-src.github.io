@@ -26,7 +26,7 @@
 - (Sat) **Dec 5**, 2026
 	- AM [https://youtu.be/_Gzb6WaQzK8](https://youtu.be/_Gzb6WaQzK8)
 	- PM [https://youtu.be/Gxx534I-cKk](https://youtu.be/Gxx534I-cKk)
-	
+
 - (Sat) **Dec 12**, 2026
 - (Fri) **Dec 18**, 2026
 - (Sat) **Dec 19**, 2026
@@ -92,7 +92,7 @@ TBA
 [Pannawat N.](ttps://pannawat1233.github.io/Profile),
 [Panupong O.](#),
 [Paripat S.](https://paripat-srikladnu.github.io/Profile),
-[Pattadon A.](#),
+[Pattadon A.](https://kzerkeng.github.io/Profile),
 [Pattaraporn N.](#),
 [Peeranut T.](#),
 [Phannakorn D.](#),
@@ -196,6 +196,7 @@ Integrity,
 [Plaintext](https://tnniix48.github.io/plaintext),
 [Policy](https://watsapol-pinkrekkrij-art.github.io/Policy),
 [Privacy](https://phannakorn0257.github.io/Privacy),
+[Purging](https://kzerkeng.github.io/Purging),
 [Quantitatvie](https://devphutthi.github.io/Quantitative),
 [Recovery Time Objective (RTO)](https://zchuckyx.github.io/rto),
 [Risk](https://sirawit17766.github.io/Risk),
