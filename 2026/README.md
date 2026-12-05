@@ -127,7 +127,7 @@ TBA
 [Thanakit S.](#),
 [Thananan W.](https://r24u.github.io/Profile),
 [Thanayos B.](https://babyjust.github.io/Profile),
-[Theeradech H.](#),
+[Theeradech H.](https://zackkyjang.github.io/profile),
 [Thinnakorn J.](#),
 [Ukkun C.](https://ukkunchamchoi.github.io/Profile),
 [Varunyu K.](#),
