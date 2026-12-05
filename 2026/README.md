@@ -84,7 +84,7 @@ TBA
 [Naramon S.](https://minniemy1234.github.io/Profile),
 [Nathawat T.](#),
 [Nattanan H.](#),
-[Nawaphon P.](#),
+[Nawaphon P.](https://kewsudlior.github.io/profile),
 [Ngeonpetch D.](https://ngeon77.github.io/Profile),
 [Nichakorn C.](https://nichakornlee.github.io/Profile),
 [Nisarat K.](https://nisaratkaewpok2526.github.io/profile),
