@@ -242,6 +242,8 @@ Integrity,
 
 <a name="references"></a>
 ### **References**
+- [OpenAI - Security](https://openai.com/news/security/)
+- [Antropic - Cybersecurity](https://www.anthropic.com/search?topic=cybersecurity)
 - [Security Update Guide, Microsoft](https://msrc.microsoft.com/update-guide/vulnerability)
 - [Security Essentials](https://learning.lpi.org/en/learning-materials/020-100/) - LPI
 - [Software Engineering Body of Knowledge (SWEBOK)](https://www.computer.org/education/bodies-of-knowledge/software-engineering)
