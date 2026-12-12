@@ -28,6 +28,7 @@
 	- PM [https://youtu.be/Gxx534I-cKk](https://youtu.be/Gxx534I-cKk)
 
 - (Sat) **Dec 12**, 2026
+	- Hour of Code - Crypto Challenge
 	![Hour of Code](Image/20261212_123352.jpg "Hour of Code")
 	![Hour of Code](Image/20261212_Merged.jpg "Hour of Code")
 
