@@ -28,7 +28,8 @@
 	- PM [https://youtu.be/Gxx534I-cKk](https://youtu.be/Gxx534I-cKk)
 
 - (Sat) **Dec 12**, 2026
-	![Int'l Computer Security Day '26](Image/20261212_Merged.jpg "Students")
+	![Hour of Code](Image/20261212_123352.jpg "Hour of Code")
+	![Hour of Code](Image/20261212_Merged.jpg "Hour of Code")
 
 - (Fri) **Dec 18**, 2026
 - (Sat) **Dec 19**, 2026
