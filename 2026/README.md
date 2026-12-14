@@ -76,7 +76,7 @@ TBA
 [Chokanan P.](https://fkz-5.github.io/Profile),
 [Chonchanok R.](https://mxd3ll.github.io/profile),
 [Dechathon T.](https://guidct17160.github.io/Profile),
-[Jakkapat S.](#),
+[Jakkapat S.](https://jakkapat1513123.github.io/profile),
 [Keerati S.](https://ppruckkkk.github.io/profile),
 [Khounuch S.](#),
 [Kitiphoom S.](https://kitwow.github.io/profile),
