@@ -29,7 +29,7 @@
 
 - (Sat) **Dec 12**, 2026
 	- Hour of Code - Crypto Challenge
-	![Maykin Warasart, PhD](Image/20261212_123352.jpg "Hour of Code")
+	![Maykin Warasart, PhD](Image/20261212_123352.jpg "Hour of Code - Maykin Warasart, PhD")
 	![Hour of Code](Image/20261212_Merged.jpg "Hour of Code")
 
 - (Fri) **Dec 18**, 2026
