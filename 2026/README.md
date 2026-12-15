@@ -173,7 +173,7 @@ TBA
 [Data Owner/Controller](https://ngeon77.github.io/Data-owner-controller),
 [Decryption](https://phoodis.github.io/Decryption/),
 [Digital Certificate](https://paripat-srikladnu.github.io/Digital-certificate),
-[Digital Signature](https://thanadol23.github.io/Digital-signatures/),
+[Digital Signature](https://thanadol23.github.io/Digital-signatures),
 [Dynamic Testing](https://thirdbot.github.io/Dynamic-testing),
 [Encoding](https://vayukx.github.io/Encoding),
 [Encryption](https://fkz-5.github.io/Encryption),
