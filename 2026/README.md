@@ -127,7 +127,7 @@ TBA
 [Suwat S.](https://kiyang101.github.io/Profile),
 [Tanakit T.](https://dekpete888.github.io/profile),
 [Techit S.](#),
-[Thanadol O.](#),
+[Thanadol O.](https://thanadol23.github.io/Profile),
 [Thanakit S.](#),
 [Thananan W.](https://r24u.github.io/Profile),
 [Thanayos B.](https://babyjust.github.io/Profile),
