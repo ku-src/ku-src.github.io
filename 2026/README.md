@@ -38,6 +38,7 @@
 
 - (Sat) **Dec 19**, 2026
 - (Sat) **Dec 26**, 2026
+- (Sat) **Jan 2**, 2027
 
 <a name="lecturer"></a>
 ### **Lecturer**
