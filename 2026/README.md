@@ -33,6 +33,9 @@
 	![Hour of Code](Image/20261212_Merged.jpg "Hour of Code")
 
 - (Fri) **Dec 18**, 2026
+	- AM [https://youtu.be/hUvlu2iGP_8](https://youtu.be/hUvlu2iGP_8)
+	- PM [https://youtu.be/wlOdkaHNoiA](https://youtu.be/wlOdkaHNoiA)
+	
 - (Sat) **Dec 19**, 2026
 - (Sat) **Dec 26**, 2026
 
