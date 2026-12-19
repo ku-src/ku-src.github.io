@@ -35,6 +35,7 @@
 - (Fri) **Dec 18**, 2026
 	- AM - [https://youtu.be/hUvlu2iGP_8](https://youtu.be/hUvlu2iGP_8)
 	- PM - [https://youtu.be/wlOdkaHNoiA](https://youtu.be/wlOdkaHNoiA)
+	![Hello, Linux!](Image/20261218.png "Hello, Linux!")
 
 - (Sat) **Dec 19**, 2026
 	- AM - [https://youtu.be/JsizSDZWuHk](https://youtu.be/JsizSDZWuHk)
