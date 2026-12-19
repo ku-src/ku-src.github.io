@@ -37,6 +37,9 @@
 	- PM - [https://youtu.be/wlOdkaHNoiA](https://youtu.be/wlOdkaHNoiA)
 
 - (Sat) **Dec 19**, 2026
+	- AM - [https://youtu.be/JsizSDZWuHk](https://youtu.be/JsizSDZWuHk)
+	- PM - [https://youtu.be/hXgnwhjJX3A](https://youtu.be/hXgnwhjJX3A)
+
 - (Sat) **Dec 26**, 2026
 - (Sat) **Jan 2**, 2027
 
