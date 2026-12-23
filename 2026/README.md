@@ -148,7 +148,7 @@ TBA
 [Waranya P.](https://waranya-pan.github.io/Profile),
 [Warin S.](https://warincode.github.io/Profile),
 [Watsapol P.](https://watsapol-pinkrekkrij-art.github.io/Profile),
-[Weerawat B.](#),
+[Weerawat B.](https://weerawat-b.github.io/Profile),
 [Wetphisit P.](https://jentlej.github.io/Profile),
 [Wutthinan P.](#),
 [Wutthiphat S.](https://fivegi.github.io/Profile/)
